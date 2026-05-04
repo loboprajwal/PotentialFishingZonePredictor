@@ -1,0 +1,45 @@
+# ── Core data ────────────────────────────────────────────────
+pandas>=2.0
+numpy>=1.24
+scipy>=1.11
+requests>=2.31
+
+# ── Biodiversity APIs ────────────────────────────────────────
+pygbif>=0.6.3
+pyobis>=1.0.0
+
+# ── Geospatial ───────────────────────────────────────────────
+geopandas>=0.14
+shapely>=2.0
+rasterio>=1.3
+xarray>=2023.6
+netCDF4>=1.6
+pyproj>=3.6
+fiona>=1.9
+folium>=0.14          # optional notebook maps
+
+# ── Satellite / ERDDAP ───────────────────────────────────────
+erddapy>=2.0
+copernicusmarine>=1.2  # Copernicus Marine Toolbox (CMEMS)
+
+# ── ML ───────────────────────────────────────────────────────
+scikit-learn>=1.3
+xgboost>=2.0
+joblib>=1.3
+
+# ── API backend ──────────────────────────────────────────────
+fastapi>=0.110
+uvicorn[standard]>=0.27
+python-multipart>=0.0.9
+python-dotenv>=1.0
+
+# ── Tile generation ──────────────────────────────────────────
+rio-cogeo>=3.6         # Cloud-Optimised GeoTIFF export
+mercantile>=1.2
+
+# ── Notebook / viz ───────────────────────────────────────────
+jupyter>=1.0
+ipykernel>=6.0
+matplotlib>=3.7
+seaborn>=0.12
+statsmodels>=0.14

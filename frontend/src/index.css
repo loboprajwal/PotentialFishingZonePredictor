@@ -1,0 +1,95 @@
+:root {
+  /* Color Palette */
+  --bg-dark: #000080;
+  --bg-panel: #ffffff;
+  --bg-card: #ffffff;
+  
+  --text-main: #1e293b;
+  --text-muted: #708090;
+  --text-light: #f8fafc;
+  
+  --border-color: #e2e8f0;
+  
+  --accent-pfz: #FF6B35;
+  --accent-node: #2196F3;
+  --accent-success: #10b981;
+  
+  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+  --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+  
+  /* Glassmorphism */
+  --glass-bg: rgba(255, 255, 255, 0.7);
+  --glass-border: 1px solid rgba(255, 255, 255, 0.5);
+  --glass-blur: blur(12px);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+  font-family: 'Montserrat', system-ui, -apple-system, sans-serif;
+  color: var(--text-main);
+  background-color: var(--bg-card);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Leaflet Popup overrides for modern look */
+.leaflet-popup-content-wrapper {
+  border-radius: 8px !important;
+  box-shadow: var(--shadow-lg) !important;
+  padding: 0 !important;
+  overflow: hidden;
+  border: 1px solid var(--border-color);
+}
+.leaflet-popup-content {
+  margin: 0 !important;
+  line-height: 1.5 !important;
+  font-family: 'Montserrat', sans-serif !important;
+}
+.leaflet-popup-tip-container {
+  display: none !important; /* hide the little triangle for a cleaner card look */
+}
+
+/* Maritime Annotations */
+.maritime-label {
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 800;
+  font-size: 16px;
+  letter-spacing: 0.1em;
+  color: #FFFFFF;
+  text-shadow: 
+    -2px -2px 0 #000080,  
+     2px -2px 0 #000080,
+    -2px  2px 0 #000080,
+     2px  2px 0 #000080,
+     0px  3px 4px rgba(0,0,0,0.4);
+}
+
+/* Base button resets */
+button {
+  font-family: inherit;
+}
